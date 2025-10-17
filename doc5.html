@@ -1,0 +1,41 @@
+<!-- <!DOCTYPE html> -->
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <h1>Calculadora</h1>
+
+  <form>
+    num 1: <input type="number" id="num1" name="numero1">
+
+    <br>
+
+    num 2: <input type="number" id="num2" name="numero2">
+
+    <br>
+    
+    
+  </form>
+  
+  <button onclick="somar()"> Somar </button>
+  <br>
+  
+  Resultado da Soma: <p id="resultado"></p>
+
+</body>
+
+<script>
+  function somar(){
+    num1 = Number(document.getElementById("num1").value)
+    num2 = Number(document.getElementById("num2").value)
+
+    document.getElementById("resultado").innerHTML = num1 + num2;
+  }
+</script>
+
+</html>
